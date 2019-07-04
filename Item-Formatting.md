@@ -1,5 +1,6 @@
 # General
 * "material","amount","ItemMeta",...
+* Example: https://github.com/huynhqtienvtag/ChestCommands/blob/master/Plugin/src/main/resources/menu/custom_gui.yml
 # Item Meta
 
 ***
