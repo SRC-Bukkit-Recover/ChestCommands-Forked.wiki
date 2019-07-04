@@ -29,7 +29,7 @@ Example: "...,effect: SPEED|300|1 NIGHT_VISION|300|1,..."
 ***
 ### Enchantment
 * Format: "...,enchant: type|level type1|level1 ...,..."
-* Type: use MINECRAFT's type
+* Type: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/enchantments/Enchantment.html
 
 Example: "...,enchant: Knockback|1 Smite|1,..."
 
