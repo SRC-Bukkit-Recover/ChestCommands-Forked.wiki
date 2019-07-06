@@ -7,7 +7,7 @@
 
 ### Name & Lore
 * Name Format: "...,name: displayname,..."
-* Lore Format: "...,name: lore1 lore2,..."
+* Lore Format: "...,,lore: lore1 lore2,..."
 
 Note: You can use "_" to create spaces
 
