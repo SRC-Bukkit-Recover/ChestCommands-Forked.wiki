@@ -53,3 +53,9 @@ Example: "...,pattern: CREEPER|GREEN DIAGONAL_LEFT|BLACK,..."
 * Item Flag: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/inventory/ItemFlag.html
 
 Example: "...,flag: HIDE_ATTRIBUTES HIDE_DESTROYS HIDE_ENCHANTS,..."
+***
+### Skull
+* Format: "...,skull: skullOwner,..."
+* You can use hdb-<head_id> as a 'skullOwner' if you have installed HeadDatabase
+
+Example: "...,skull: Notch,..." or "...,skull: hdb-1,..."
