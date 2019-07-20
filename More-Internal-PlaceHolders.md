@@ -11,3 +11,4 @@
 * {food_level}
 * {ip}
 * {biome}
+* {ping}
