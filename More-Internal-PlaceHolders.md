@@ -1,3 +1,5 @@
+* {points}
+* {tokens}
 * {x}
 * {y}
 * {z}
