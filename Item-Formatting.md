@@ -59,3 +59,11 @@ Example: `"...,flag: HIDE_ATTRIBUTES HIDE_DESTROYS HIDE_ENCHANTS,..."`
 * You can use hdb-<head_id> as a 'skullOwner' if you have installed HeadDatabase
 
 Example: `"...,skull: Notch,..." or "...,skull: hdb-1,..."`
+***
+### Firework
+* Format: `"...,firework: type|color|fade|flicker|trail type1|color1|fade1|flicker1|trail1,..."`
+* Type: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/FireworkEffect.Type.html
+* Color and Fade: use <R>.<G>.<B>
+* Flicker and Trail: true or false
+
+Example: `"...,firework: ball_large|0.255.0-0.0.255|125.255.0|true|false star|255.0.0|0.255.0|false|true,..."`
