@@ -64,6 +64,7 @@ Example: `"...,skull: Notch,..." or "...,skull: hdb-1,..."`
 * Format: `"...,firework: type|color|fade|flicker|trail type1|color1|fade1|flicker1|trail1,..."`
 * Type: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/FireworkEffect.Type.html
 * Color and Fade Format: `{R}.{G}.{B}`
+* You can add more color by using hyphen ``-``
 * Flicker and Trail: `true` or `false`
 
 Example: `"...,firework: ball_large|0.255.0-0.0.255|125.255.0|true|false star|255.0.0|0.255.0|false|true,..."`
