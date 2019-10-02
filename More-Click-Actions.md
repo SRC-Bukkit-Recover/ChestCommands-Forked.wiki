@@ -5,3 +5,4 @@
 * "title: {title}|{subtitle}"
 * "title: {title}|{subtitle}|{fadeIn}|{stay}|{fadeOut}"
 * "condition: {expression}"
+* "close: {boolean}"
