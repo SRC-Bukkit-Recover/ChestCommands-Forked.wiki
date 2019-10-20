@@ -68,3 +68,8 @@ Example: `"...,skull: Notch,..." or "...,skull: hdb-1,..."`
 * Flicker and Trail: `true` or `false`
 
 Example: `"...,firework: ball_large|0.255.0-0.0.255|125.255.0|true|false star|255.0.0|0.255.0|false|true,..."`
+***
+### Unbreakable
+* Format: `"..., unbreakable,..."`
+
+Example: `"diamond_sword, 1, unbreakable,..."`
