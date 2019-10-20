@@ -14,3 +14,5 @@
 * {ip}
 * {biome}
 * {ping}
+* {group}
+* {rainbow}
