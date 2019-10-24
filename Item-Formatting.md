@@ -56,11 +56,11 @@ Example: `"...,flag: HIDE_ATTRIBUTES HIDE_DESTROYS HIDE_ENCHANTS,..."`
 ***
 ### Skull
 * Format: `"...,skull: skullOwner,..."`
-* You can use hdb-<head_id> as a 'skullOwner' if you have installed HeadDatabase
-* You can use hp-<head_name> as a 'skullOwner' if you have installed HeadsPlus
-* You can use eh-<head_id> as a 'skullOwner' if you have installed EpicHeads
-* You can use eh-global-<head_id> as a 'skullOwner' if you have installed EpicHeads
-* You can use eh-local-<head_id> as a 'skullOwner' if you have installed EpicHeads
+* You can use `hdb-<head_id>` as a 'skullOwner' if you have installed HeadDatabase
+* You can use `hp-<head_name>` as a 'skullOwner' if you have installed HeadsPlus
+* You can use `eh-<head_id>` as a 'skullOwner' if you have installed EpicHeads
+* You can use `eh-global-<head_id>` as a 'skullOwner' if you have installed EpicHeads
+* You can use `eh-local-<head_id>` as a 'skullOwner' if you have installed EpicHeads
 
 Example: `"...,skull: Notch,..." or "...,skull: hdb-1,..."`
 ***
