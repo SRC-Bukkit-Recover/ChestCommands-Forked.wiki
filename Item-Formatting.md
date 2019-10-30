@@ -61,6 +61,7 @@ Example: `"...,flag: HIDE_ATTRIBUTES HIDE_DESTROYS HIDE_ENCHANTS,..."`
 * You can use `eh-<head_id>` as a 'skullOwner' if you have installed EpicHeads
 * You can use `eh-global-<head_id>` as a 'skullOwner' if you have installed EpicHeads
 * You can use `eh-local-<head_id>` as a 'skullOwner' if you have installed EpicHeads
+* You can use URL as a 'skullOwner' if you want to get heads from Internet (minecraft-heads, etc)
 
 Example: `"...,skull: Notch,..." or "...,skull: hdb-1,..."`
 ***
