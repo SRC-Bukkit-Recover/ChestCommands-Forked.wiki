@@ -1,5 +1,5 @@
 ***
-* This is a trick with "SLOT" node that you can set multiple slots at once.
+* **This is a trick with "SLOT" node that you can set multiple slots at once.**
 ***
 # Usage
 * Write the number of slots seperated with comma `,`
