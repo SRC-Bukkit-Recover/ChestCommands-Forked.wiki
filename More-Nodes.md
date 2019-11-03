@@ -1,5 +1,6 @@
 ## Menu settings
-* "inventory-type: <type>"
+* "inventory-type: <_type>"
+* "close-actions: <close_commands>"
 
 ## Item Settings
 * "SLOT: "
