@@ -27,7 +27,7 @@ MONEY:
   TAKE: false
   MESSAGE: "&cYou don't have enough money"
 ```
-* If you just set `VALUE`, you can set it "directly". Here is a example for that, this time it will check if the player has a gold block and a diamond block.
+* If you just set `VALUE`, you can set it "directly". Here is a example for that, this time it will check if the player has a gold block and a diamond block, and take them.
 ```
 ITEM: 'gold_block;diamond_block'
 ```
