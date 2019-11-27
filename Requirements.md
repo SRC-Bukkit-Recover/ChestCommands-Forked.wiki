@@ -31,3 +31,7 @@ MONEY:
 ```
 ITEM: 'gold_block;diamond_block'
 ```
+* Let's make it more complicated. This time we will check if the money of the player is higher than 100 multiplied by his level plus 1.
+```
+MONEY: "100 * ({level} + 1)"
+```
