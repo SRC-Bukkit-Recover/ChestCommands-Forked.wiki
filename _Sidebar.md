@@ -8,6 +8,7 @@
 * [Nodes](https://github.com/huynhqtienvtag/ChestCommands/wiki/More-Nodes)
 ***
 ### Wiki
+* [Item Formatting](https://github.com/SRC-Bukkit-Recover/ChestCommands/wiki/Item-Formatting)
 * [Default Icon](https://github.com/SRC-Bukkit-Recover/ChestCommands/wiki/Default-Icon)
 * [Multiple Slots](https://github.com/SRC-Bukkit-Recover/ChestCommands/wiki/Multiple-Slots)
 * [Requirements](https://github.com/SRC-Bukkit-Recover/ChestCommands/wiki/Requirements)
