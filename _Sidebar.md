@@ -10,4 +10,5 @@
 ### Wiki
 * [Default Icon](https://github.com/SRC-Bukkit-Recover/ChestCommands/wiki/Default-Icon)
 * [Multiple Slots](https://github.com/SRC-Bukkit-Recover/ChestCommands/wiki/Multiple-Slots)
+* [Requirements](https://github.com/SRC-Bukkit-Recover/ChestCommands/wiki/Requirements)
 ***
