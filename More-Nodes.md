@@ -19,7 +19,7 @@
 * "COOLDOWN.<click_type>: "
 * "COOLDOWN.DEFAULT: "
 * "COOLDOWN-MESSAGE: "
-* "VIEW-REQUIREMENT: "
-* "CLICK-REQUIREMENT: "
-* "CLICK-REQUIREMENT.<click_type>: "
-* "CLICK-REQUIREMENT.DEFAULT: "
+* "VIEW-REQUIREMENT: " see [Requirements](https://github.com/SRC-Bukkit-Recover/ChestCommands/wiki/Requirements)
+* "CLICK-REQUIREMENT: " see [Requirements](https://github.com/SRC-Bukkit-Recover/ChestCommands/wiki/Requirements)
+* "CLICK-REQUIREMENT.<click_type>: " see [Requirements](https://github.com/SRC-Bukkit-Recover/ChestCommands/wiki/Requirements)
+* "CLICK-REQUIREMENT.DEFAULT: " see [Requirements](https://github.com/SRC-Bukkit-Recover/ChestCommands/wiki/Requirements)
