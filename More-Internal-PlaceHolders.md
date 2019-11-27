@@ -1,3 +1,6 @@
+***
+* **This is a list of placeholders that are available for this fork**
+***
 * {points}
 * {tokens}
 * {x}
