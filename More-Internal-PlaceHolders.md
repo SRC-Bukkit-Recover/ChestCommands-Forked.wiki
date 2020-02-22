@@ -3,6 +3,7 @@
 ***
 * {points}
 * {tokens}
+* {money_formatted}
 * {x}
 * {y}
 * {z}
